@@ -1,0 +1,24 @@
+.text-center{
+    color: white;
+    text-align: center;
+    padding-top: 15px;
+}
+.bg{
+    background: rgb(32, 32, 67);
+    margin-left: 37%;
+    margin-right: 37%;
+    border-radius: 1rem;
+}
+.mx-auto{
+    margin: auto;
+    padding-bottom: 15px;
+}
+.flex{
+    display: flex;
+}
+.flex-col{
+    flex-direction: column;
+}
+.item-center{
+    align-items: center;
+}
